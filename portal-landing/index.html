@@ -1,0 +1,204 @@
+﻿<!doctype html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>أفق | بوابة خدمات الموظفين</title>
+    <meta name="description"
+        content="خدمات موظفي أفق لتقديم طلبات الإجازة والدعم الفني وحجز القاعات وتحديث البيانات وطلب الشهادات ومشاركة الاقتراحات.">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        body {
+            font-family: Tahoma, Arial, sans-serif
+        }
+
+        :focus-visible {
+            outline: 3px solid #d97706;
+            outline-offset: 4px
+        }
+
+        .icon {
+            width: 48px;
+            height: 48px;
+            padding: 11px;
+            border-radius: 15px;
+            background: #e1f7f1;
+            color: #006b5b;
+            fill: none;
+            stroke: currentColor;
+            stroke-width: 1.7;
+            stroke-linecap: round;
+            stroke-linejoin: round
+        }
+
+        summary {
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            padding-block: 1.25rem;
+            font-weight: bold
+        }
+
+        summary::-webkit-details-marker {
+            display: none
+        }
+
+        summary::after {
+            content: '+';
+            color: #006b5b;
+            font-size: 1.4rem
+        }
+
+        details[open] summary::after {
+            content: '−'
+        }
+
+        details p {
+            padding-bottom: 1.25rem;
+            color: #425569;
+            line-height: 1.9
+        }
+    </style>
+</head>
+
+<body id="home" class="bg-slate-50 text-[#102e43] leading-relaxed">
+    <a href="#main" class="sr-only focus:not-sr-only focus:bg-white">تخطّي إلى المحتوى</a>
+    <header class="bg-white">
+        <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-5 sm:px-8">
+            <a href="#home" class="text-3xl font-bold text-teal-800">أفق</a>
+            <nav aria-label="التنقل الرئيسي" class="flex gap-3 text-sm font-bold sm:gap-8 sm:text-base">
+                <a class="hover:underline" href="#home">الرئيسية</a>
+                <a class="hover:underline" href="#services">الخدمات</a>
+                <a class="hover:underline" href="#faq">الأسئلة الشائعة</a>
+            </nav>
+        </div>
+    </header>
+    <main id="main">
+        <section aria-labelledby="welcome" class="relative isolate overflow-hidden bg-[#092e43] text-white">
+            <svg aria-hidden="true"
+                class="absolute bottom-0 left-0 -z-10 w-full opacity-25 sm:w-3/5 sm:opacity-60 lg:opacity-100"
+                viewBox="0 0 700 410" fill="none">
+                <defs>
+                    <linearGradient id="sky">
+                        <stop stop-color="#167b79" />
+                        <stop offset="1" stop-color="#092e43" />
+                    </linearGradient>
+                    <linearGradient id="sun" x2="0" y2="1">
+                        <stop stop-color="#ffe5ac" />
+                        <stop offset="1" stop-color="#f5ae68" />
+                    </linearGradient>
+                </defs>
+                <path fill="url(#sky)" d="M0 0h700v410H0z" />
+                <g stroke="#95e4ce" opacity=".3">
+                    <circle cx="245" cy="247" r="144" />
+                    <circle cx="245" cy="247" r="188" />
+                    <circle cx="245" cy="247" r="231" />
+                </g>
+                <circle cx="245" cy="247" r="100" fill="url(#sun)" />
+                <path fill="#359d90" d="M0 230Q90 154 237 262T590 290V410H0Z" />
+                <path fill="#146966" d="M0 334Q140 320 296 243T600 310V410H0Z" />
+                <path fill="#0d4855" d="M0 255Q110 241 261 332T660 302V410H0Z" />
+                <path fill="#092e43" d="M0 398Q165 405 340 321T700 292V410H0Z" />
+                <path stroke="#a7f3d0" opacity=".6" d="M0 350Q140 336 296 259T590 320" />
+            </svg>
+            <div class="mx-auto max-w-6xl px-5 py-16 sm:px-8 lg:py-20">
+                <p class="mb-4 font-bold text-teal-200">بوابة خدمات الموظفين</p>
+                <h1 id="welcome" class="text-3xl font-bold leading-snug sm:text-4xl lg:text-5xl">مرحبًا بكِ في بوابة أفق
+                </h1>
+                <p class="mt-4 max-w-md text-lg leading-8 text-slate-100">من طلب الإجازة إلى حجز قاعة الاجتماع، تجدين
+                    خدماتك اليومية في مكان واحد.</p>
+                <a href="#services"
+                    class="mt-7 inline-flex items-center gap-5 rounded-xl bg-teal-200 px-6 py-3 font-bold text-[#092e43] hover:bg-teal-100">ابدئي
+                    طلبك <span aria-hidden="true">←</span></a>
+            </div>
+        </section>
+        <section id="services" aria-labelledby="service-title" class="mx-auto max-w-6xl px-5 py-14 sm:px-8">
+            <h2 id="service-title" class="mb-7 text-3xl font-bold">خدمات الموظفين</h2>
+            <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+                <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+                    <svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+                        <path d="M5 5h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V7q0-2 2-2M7 3v4m10-4v4M3 10h18M9 15l2 2 4-4" />
+                    </svg>
+                    <h3 class="mt-4 text-xl font-bold">طلب إجازة</h3>
+                    <p class="mt-2 text-slate-600">حددي نوع الإجازة وتاريخ بدايتها ونهايتها.</p>
+                </article>
+                <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+                    <svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+                        <path d="M3 15v-3a9 9 0 0 1 18 0v5q0 4-5 4h-4M3 12h4v6H5q-2 0-2-2zM21 12h-4v6h4z" />
+                    </svg>
+                    <h3 class="mt-4 text-xl font-bold">طلب دعم فني</h3>
+                    <p class="mt-2 text-slate-600">أبلغي عن مشكلة في جهازك أو حسابك.</p>
+                </article>
+                <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+                    <svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+                        <path d="M2 21h20M5 21V3h14v18M9 21v-6h6v6M9 7h1m4 0h1m-6 4h1m4 0h1" />
+                    </svg>
+                    <h3 class="mt-4 text-xl font-bold">حجز قاعة</h3>
+                    <p class="mt-2 text-slate-600">اختاري قاعة تناسب عدد الحضور وموعد الاجتماع.</p>
+                </article>
+                <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+                    <svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+                        <path d="M12 3a4 4 0 1 0 0 8 4 4 0 1 0 0-8M3 21v-2q0-5 9-5M13 21l1-4 6-6 3 3-6 6z" />
+                    </svg>
+                    <h3 class="mt-4 text-xl font-bold">تحديث البيانات</h3>
+                    <p class="mt-2 text-slate-600">عدّلي بياناتك الشخصية ومعلومات التواصل.</p>
+                </article>
+                <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+                    <svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+                        <path
+                            d="M10 21H5V3h10l4 4v4M14 3v5h5M8 9h3m-3 4h3M17 12a3 3 0 1 0 0 6 3 3 0 1 0 0-6M15 18v4l2-1 2 1v-4" />
+                    </svg>
+                    <h3 class="mt-4 text-xl font-bold">شهادة تعريف</h3>
+                    <p class="mt-2 text-slate-600">اطلبي شهادة تثبت عملك لدى أفق.</p>
+                </article>
+                <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+                    <svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+                        <path d="M9 17c0-4-4-4-4-9a7 7 0 0 1 14 0c0 5-4 5-4 9zM10 21h4M12 17v-6m-2-2 2 2 2-2" />
+                    </svg>
+                    <h3 class="mt-4 text-xl font-bold">الاقتراحات</h3>
+                    <p class="mt-2 text-slate-600">شاركي أفكارك لتحسين الخدمات وبيئة العمل.</p>
+                </article>
+            </div>
+        </section>
+        <section id="faq" aria-labelledby="questions" class="bg-white">
+            <div class="mx-auto max-w-6xl px-5 py-14 sm:px-8 md:grid md:grid-cols-3 md:gap-8">
+                <h2 id="questions" class="mb-5 text-3xl font-bold">الأسئلة الشائعة</h2>
+                <div class="divide-y divide-slate-200 md:col-span-2">
+                    <details>
+                        <summary>كيف أجد الخدمة المناسبة؟</summary>
+                        <p>اضغطي على «ابدئي طلبك» للانتقال إلى قائمة الخدمات، ثم راجعي الوصف أسفل كل خدمة.</p>
+                    </details>
+                    <details>
+                        <summary>ما المعلومات التي أحتاجها لحجز قاعة؟</summary>
+                        <p>جهّزي تاريخ الاجتماع ووقت بدايته ومدته وعدد الحضور وأي تجهيزات تحتاجينها، مثل شاشة العرض.</p>
+                    </details>
+                    <details>
+                        <summary>ماذا أكتب في طلب الدعم الفني؟</summary>
+                        <p>اذكري اسم الجهاز أو التطبيق، وصفي المشكلة ومتى ظهرت، وأرفقي نص رسالة الخطأ إن وُجدت. تجنّبي
+                            مشاركة كلمات المرور.</p>
+                    </details>
+                    <details>
+                        <summary>ما الفرق بين الدعم الفني والاقتراحات؟</summary>
+                        <p>اختاري الدعم الفني عند تعطل خدمة أو جهاز، والاقتراحات عندما تكون لديكِ فكرة لتطوير خدمة أو
+                            تحسين بيئة العمل.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="bg-[#092e43] text-white">
+        <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-5 px-5 py-8 sm:px-8">
+            <p><strong class="me-4 text-2xl text-teal-200">أفق</strong> © 2026 جميع الحقوق محفوظة</p>
+            <nav aria-label="روابط التذييل" class="flex gap-5 text-sm">
+                <a class="hover:underline" href="#services">الخدمات</a>
+                <a class="hover:underline" href="#faq">الأسئلة الشائعة</a>
+                <a class="hover:underline" href="#home">العودة للأعلى ↑</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+
+</html>
